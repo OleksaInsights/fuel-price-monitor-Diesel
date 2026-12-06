@@ -3,17 +3,14 @@ run_all.py - the "conductor". The GitHub robot runs THIS file every hour.
 
 What it does each time it runs:
   1. Notes the current time (UTC).
-  2. Decides which countries to collect:
-       - Paris, Madrid, Lisboa: every hour
-       - Berlin, Wien: every 3 hours (00, 03, 06, ... UTC) to stay gentle
-     (with --all, e.g. for a manual test, it collects all five at once)
+  2. Collects ALL five capitals in the same run, so every snapshot is taken
+     at the same moment in all countries (the robot runs every 3 hours).
   3. Runs each country's recipe. If one country fails, the others still run.
   4. Saves the rows and writes one log line per country.
 
-Run it yourself (optional):   python run_all.py --all
+Run it yourself (optional):   python run_all.py
 """
 
-import argparse
 import sys
 import traceback
 
@@ -21,19 +18,12 @@ from collectors import austria, france, germany, portugal, spain
 from collectors.common import now_utc, save_rows, write_log
 from collectors.germany import SkipCountry
 
-HOURLY = {"FR": france, "ES": spain, "PT": portugal}
-EVERY_3_HOURS = {"DE": germany, "AT": austria}
+COUNTRIES = {"FR": france, "ES": spain, "PT": portugal, "DE": germany, "AT": austria}
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Collect diesel prices for 5 capitals.")
-    parser.add_argument("--all", action="store_true", help="collect all five countries now")
-    args = parser.parse_args()
-
     run_time = now_utc()
-    countries = dict(HOURLY)
-    if args.all or run_time.hour % 3 == 0:
-        countries.update(EVERY_3_HOURS)
+    countries = COUNTRIES
 
     print(f"Run at {run_time.isoformat()} - countries: {', '.join(countries)}")
     successes = 0

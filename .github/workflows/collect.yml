@@ -1,12 +1,15 @@
 # The robot's alarm clock.
 # GitHub reads this file and runs the steps below:
-#   - automatically, every hour at minute 5 (UTC clock = Vienna time minus 1 hour)
-#   - or when you click "Run workflow" in the Actions tab (manual test: all 5 countries)
+#   - automatically, every 3 hours at minute 5 (UTC clock = Vienna time minus 1 hour):
+#     00:05, 03:05, 06:05, 09:05, 12:05, 15:05, 18:05, 21:05 UTC
+#     = 01:05, 04:05, 07:05, 10:05, 13:05, 16:05, 19:05, 22:05 Vienna time
+#   - or when you click "Run workflow" in the Actions tab (manual test)
+# Each run collects all five capitals at the same moment.
 name: Collect diesel prices
 
 on:
   schedule:
-    - cron: "5 * * * *"        # minute 5 of every hour, every day
+    - cron: "5 */3 * * *"      # minute 5 of every 3rd hour, every day
   workflow_dispatch:           # adds the "Run workflow" button
 
 permissions:
@@ -35,12 +38,7 @@ jobs:
       - name: 4. Collect prices
         env:
           TANKERKOENIG_API_KEY: ${{ secrets.TANKERKOENIG_API_KEY }}
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            python run_all.py --all
-          else
-            python run_all.py
-          fi
+        run: python run_all.py
 
       - name: 5. Save the new data into the repository
         if: always()

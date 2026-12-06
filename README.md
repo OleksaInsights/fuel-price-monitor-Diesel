@@ -9,13 +9,14 @@ times of day (including nights and weekends) in Paris, Madrid, Lisbon, Berlin an
 
 A small Python program collects the current diesel price of the filling stations in five
 capitals from **official government price databases**. A GitHub Actions "robot" runs it
-automatically every hour, so we get many snapshots per day over at least 7 days.
+automatically every 3 hours (8 snapshots per day, day and night), collecting all five capitals
+at the same moment, over at least 7 days.
 
 | Capital | Source (official) | How often we collect | Brand available? |
 |---|---|---|---|
-| Paris (FR) | Ministry of Economy – *Prix des carburants, flux instantané v2* (data.economie.gouv.fr) | every hour | no → added from OpenStreetMap |
-| Madrid (ES) | Ministry for the Ecological Transition (MITECO) REST service | every hour | yes ("Rótulo") |
-| Lisboa (PT) | DGEG – *Preços dos Combustíveis Online* | every hour | yes ("Marca") |
+| Paris (FR) | Ministry of Economy – *Prix des carburants, flux instantané v2* (data.economie.gouv.fr) | every 3 hours | no → added from OpenStreetMap |
+| Madrid (ES) | Ministry for the Ecological Transition (MITECO) REST service | every 3 hours | yes ("Rótulo") |
+| Lisboa (PT) | DGEG – *Preços dos Combustíveis Online* | every 3 hours | yes ("Marca") |
 | Berlin (DE) | MTS-K via the Tankerkönig API (free key) | every 3 hours | yes |
 | Wien (AT) | E-Control Spritpreisrechner API | every 3 hours | names only → cleaned later |
 
@@ -39,14 +40,15 @@ data/collection_log.csv        one line per country per run (status + number of 
 
 ## How to run
 
-**Automatically:** nothing to do – GitHub Actions runs `run_all.py` every hour at minute 5 (UTC).
+**Automatically:** nothing to do – GitHub Actions runs `run_all.py` every 3 hours at minute 5 (UTC):
+00:05, 03:05, 06:05, 09:05, 12:05, 15:05, 18:05, 21:05 UTC.
 
-**Manually on GitHub:** *Actions* tab → *Collect diesel prices* → *Run workflow* (collects all five).
+**Manually on GitHub:** *Actions* tab → *Collect diesel prices* → *Run workflow* (same as the automatic run).
 
 **On your own computer (optional):**
 ```
 pip install -r requirements.txt
-python run_all.py --all
+python run_all.py
 ```
 For Berlin, first set your key: `export TANKERKOENIG_API_KEY=your-key` (Mac/Linux).
 
@@ -54,7 +56,7 @@ For Berlin, first set your key: `export TANKERKOENIG_API_KEY=your-key` (Mac/Linu
 
 * Only official public price data, no personal data.
 * One request per country per run (Vienna: 48 small requests with 1-second pauses).
-* Berlin and Vienna only every 3 hours; retries are limited; Tankerkönig requests are never retried.
+* One run every 3 hours; retries are limited; Tankerkönig requests are never retried.
 * Every request identifies the project (User-Agent).
 
 ## Known limitations
