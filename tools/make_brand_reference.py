@@ -19,7 +19,13 @@ from pathlib import Path
 
 import requests
 
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+# The main OpenStreetMap server and two public backup copies (mirrors).
+# Overpass is free and often busy, so we try each one, a few times.
+OVERPASS_SERVERS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
 USER_AGENT = "fuel-price-monitor-Diesel/1.0 (student project; github.com/OleksaInsights)"
 OUT = Path(__file__).resolve().parent.parent / "data" / "reference" / "osm_fuel_stations.csv"
 
@@ -33,15 +39,29 @@ CAPITALS = {
 }
 
 
+def ask_overpass(query):
+    """Try each server up to 2 times, waiting longer after each failure."""
+    problems = []
+    for attempt in range(2):
+        for server in OVERPASS_SERVERS:
+            try:
+                answer = requests.post(server, data={"data": query},
+                                       headers={"User-Agent": USER_AGENT}, timeout=150)
+                answer.raise_for_status()
+                return answer.json().get("elements", [])
+            except Exception as problem:
+                problems.append(f"{server}: {problem}")
+                print(f"  busy or failed: {server} ({problem}) - trying next")
+                time.sleep(20 * (attempt + 1))
+    raise RuntimeError("All OpenStreetMap servers failed:\n" + "\n".join(problems))
+
+
 def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     rows = []
     for code, (city, (s, w, n, e)) in CAPITALS.items():
         query = f'[out:json][timeout:120];nwr["amenity"="fuel"]({s},{w},{n},{e});out center tags;'
-        answer = requests.post(OVERPASS_URL, data={"data": query},
-                               headers={"User-Agent": USER_AGENT}, timeout=180)
-        answer.raise_for_status()
-        for el in answer.json().get("elements", []):
+        for el in ask_overpass(query):
             tags = el.get("tags", {})
             lat = el.get("lat") or (el.get("center") or {}).get("lat")
             lon = el.get("lon") or (el.get("center") or {}).get("lon")
