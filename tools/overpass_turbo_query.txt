@@ -1,0 +1,17 @@
+/*
+  Brand reference for the five capitals - run ONCE in the browser at https://overpass-turbo.eu/
+  What it does: asks OpenStreetMap for every fuel station ("amenity=fuel") inside a box
+  around Paris, Madrid, Lisboa, Berlin and Wien, and returns one CSV line per station
+  with its type, id, location (lat/lon) and its brand, name and operator.
+  Save the result as  data/reference/osm_fuel_stations.csv
+  Licence: ODbL - (c) OpenStreetMap contributors
+*/
+[out:csv(::type, ::id, ::lat, ::lon, brand, name, operator; true; ",")][timeout:180];
+(
+  nwr["amenity"="fuel"](48.815,2.224,48.902,2.470);    // Paris
+  nwr["amenity"="fuel"](40.310,-3.890,40.640,-3.520);  // Madrid
+  nwr["amenity"="fuel"](38.690,-9.230,38.800,-9.090);  // Lisboa
+  nwr["amenity"="fuel"](52.340,13.090,52.680,13.760);  // Berlin
+  nwr["amenity"="fuel"](48.120,16.180,48.330,16.580);  // Wien
+);
+out center;

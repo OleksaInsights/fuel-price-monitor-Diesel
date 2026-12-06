@@ -32,7 +32,8 @@ collectors/spain.py            Madrid
 collectors/portugal.py         Lisboa
 collectors/germany.py          Berlin (needs the TANKERKOENIG_API_KEY secret)
 collectors/austria.py          Wien
-tools/make_brand_reference.py  one-off download of station brands from OpenStreetMap
+tools/overpass_turbo_query.txt  one-off query (run in the browser) for station brands from OpenStreetMap
+tools/make_brand_reference.py  same download as a script (OpenStreetMap servers refuse GitHub's computers)
 .github/workflows/collect.yml  the 3-hourly schedule (GitHub Actions)
 data/<COUNTRY>/<date>.csv      collected prices, one file per country per day
 data/collection_log.csv        one line per country per run (status + number of stations)
@@ -67,6 +68,9 @@ For Berlin, first set your key: `export TANKERKOENIG_API_KEY=your-key` (Mac/Linu
   is private and only aggregated German results are shared.
 * **Madrid:** the source gives one time stamp per file, not per station.
 * **Paris:** no brand in the official data; brands are matched from OpenStreetMap by location.
+  The brand list (`data/reference/osm_fuel_stations.csv`) was downloaded once via
+  [Overpass Turbo](https://overpass-turbo.eu/) with `tools/overpass_turbo_query.txt`, because the
+  OpenStreetMap servers refused requests from GitHub Actions.
 * Prices include each country's taxes, so price levels between countries mainly reflect tax.
 
 ## Sources and licences
