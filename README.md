@@ -71,9 +71,11 @@ For Berlin, first set your key: `export TANKERKOENIG_API_KEY=your-key` (Mac/Linu
 
 ## Sources and licences
 
-* France: Ministère de l'Économie – Licence Ouverte / Etalab 2.0
-* Spain: Ministerio para la Transición Ecológica y el Reto Demográfico – open data (datos.gob.es)
-* Portugal: DGEG – Preços dos Combustíveis Online
-* Germany: Tankerkönig / MTS-K – CC BY 4.0
-* Austria: E-Control Spritpreisrechner
-* Brands: © OpenStreetMap contributors – ODbL
+| Capital | Source | Data / API address | Licence |
+|---|---|---|---|
+| Paris | Ministère de l'Économie – [Prix des carburants en France, flux instantané v2](https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/) | [API](https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=5) | [Licence Ouverte / Etalab 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) |
+| Madrid | Ministerio para la Transición Ecológica y el Reto Demográfico – [Precio de carburantes en las gasolineras españolas](https://datos.gob.es/en/catalogo/e05068001-precio-de-carburantes-en-las-gasolineras-espanolas) | [REST service](https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/help) | [datos.gob.es reuse conditions](https://datos.gob.es/en/terms) |
+| Lisboa | DGEG – [Preços dos Combustíveis Online](https://precoscombustiveis.dgeg.gov.pt/) | [API example (diesel, Lisbon district)](https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PesquisarPostos?idsTiposComb=2101&idDistrito=11&qtdPorPagina=50&pagina=1) | DGEG public data, cite source |
+| Berlin | MTS-K via [Tankerkönig](https://creativecommons.tankerkoenig.de/) | [API documentation](https://creativecommons.tankerkoenig.de/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wien | E-Control – [Spritpreisrechner](https://www.spritpreisrechner.at/) | [API documentation](https://api.e-control.at/sprit/1.0/doc/) | E-Control, cite source |
+| Brands | [OpenStreetMap](https://www.openstreetmap.org/) via [Overpass API](https://overpass-api.de/) | – | [ODbL](https://www.openstreetmap.org/copyright) – © OpenStreetMap contributors |
