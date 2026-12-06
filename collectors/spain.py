@@ -8,7 +8,7 @@ LICENCE : Spanish government open data (datos.gob.es) - free reuse, cite the sou
 UPDATES : every station must report its prices; the service refreshes about every 30 min.
 
 HOW IT WORKS
-  1. We download the stations of the province of Madrid (backup: all of Spain).
+  1. We download the stations of the province of Madrid (two official addresses are tried).
   2. We keep only stations in the municipality of Madrid.
   3. Diesel = the field "Precio Gasoleo A". Spain writes decimals with a comma
      ("1,489"), so we convert it to a number (1.489).
@@ -18,20 +18,27 @@ HOW IT WORKS
 
 from .common import ask_for_json, make_row, to_coordinate, to_number
 
-BASE = ("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/"
-        "PreciosCarburantes/EstacionesTerrestres/")
-MADRID_PROVINCE = BASE + "FiltroProvincia/28"   # 28 = province of Madrid (smaller answer)
-ALL_SPAIN = BASE                                 # backup: all ~12,000 stations
+# The ministry runs the same service under two addresses. We try both.
+SERVERS = [
+    "https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/",
+    "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/",
+]
+MADRID_PROVINCE = "FiltroProvincia/28"   # 28 = province of Madrid (smaller answer)
 
 
 def collect(run_time):
-    # The Spanish server is sometimes busy ("503"). We first ask for the province of
-    # Madrid only (a smaller, lighter request), waiting and retrying patiently;
-    # if that fails we try the full national list once more.
-    try:
-        data = ask_for_json(MADRID_PROVINCE, timeout=120, tries=4, wait_seconds=30)
-    except RuntimeError:
-        data = ask_for_json(ALL_SPAIN, timeout=180, tries=2, wait_seconds=60)
+    # The Spanish server is sometimes busy or refuses cloud computers ("503").
+    # We ask each address for the province of Madrid, with a short retry each.
+    problems = []
+    data = None
+    for server in SERVERS:
+        try:
+            data = ask_for_json(server + MADRID_PROVINCE, timeout=90, tries=2, wait_seconds=20)
+            break
+        except RuntimeError as problem:
+            problems.append(str(problem))
+    if data is None:
+        raise RuntimeError(" | ".join(problems))
     file_time = data.get("Fecha", "")                 # e.g. "08/12/2026 14:31:02"
     rows = []
     for s in data.get("ListaEESSPrecio", []):
