@@ -1,0 +1,6 @@
+run_time_utc,country,status,rows_collected,message
+2026-12-06T20:55:46+00:00,FR,ok,40,
+2026-12-06T20:55:46+00:00,ES,error,0,RuntimeError: Could not get data from https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/: 503 Server Error: Service Unavailable for url: https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/
+2026-12-06T20:55:46+00:00,PT,ok,57,
+2026-12-06T20:55:46+00:00,DE,skipped,0,TANKERKOENIG_API_KEY not set yet - Germany skipped
+2026-12-06T20:55:46+00:00,AT,ok,89,
