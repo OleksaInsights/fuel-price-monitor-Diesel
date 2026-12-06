@@ -1,0 +1,27 @@
+# Run this ONCE by hand (Actions tab -> "Build brand reference" -> Run workflow).
+# It downloads fuel-station brands from OpenStreetMap for the five capitals.
+name: Build brand reference (run once)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  brands:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/make_brand_reference.py
+      - name: Save the brand file into the repository
+        run: |
+          git config user.name "fuel-collector-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/reference
+          git diff --cached --quiet || (git commit -m "OpenStreetMap brand reference" && git pull --rebase && git push)

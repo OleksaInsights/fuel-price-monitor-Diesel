@@ -1,0 +1,77 @@
+# Diesel Price Monitor – five EU capitals
+
+Business Programming course, Option C – Automated Market Price Comparison.
+
+**Business question:** How much do diesel prices differ between brands and between
+times of day (including nights and weekends) in Paris, Madrid, Lisbon, Berlin and Vienna?
+
+## What this project does
+
+A small Python program collects the current diesel price of the filling stations in five
+capitals from **official government price databases**. A GitHub Actions "robot" runs it
+automatically every hour, so we get many snapshots per day over at least 7 days.
+
+| Capital | Source (official) | How often we collect | Brand available? |
+|---|---|---|---|
+| Paris (FR) | Ministry of Economy – *Prix des carburants, flux instantané v2* (data.economie.gouv.fr) | every hour | no → added from OpenStreetMap |
+| Madrid (ES) | Ministry for the Ecological Transition (MITECO) REST service | every hour | yes ("Rótulo") |
+| Lisboa (PT) | DGEG – *Preços dos Combustíveis Online* | every hour | yes ("Marca") |
+| Berlin (DE) | MTS-K via the Tankerkönig API (free key) | every 3 hours | yes |
+| Wien (AT) | E-Control Spritpreisrechner API | every 3 hours | names only → cleaned later |
+
+Fuel: diesel only (FR *Gazole*, ES *Gasóleo A*, PT *Gasóleo simples*, DE *Diesel*, AT *DIE*).
+
+## Project structure
+
+```
+run_all.py                     the conductor: runs the country collectors and saves results
+collectors/common.py           shared tools (polite requests, number cleaning, saving, log)
+collectors/france.py           Paris
+collectors/spain.py            Madrid
+collectors/portugal.py         Lisboa
+collectors/germany.py          Berlin (needs the TANKERKOENIG_API_KEY secret)
+collectors/austria.py          Wien
+tools/make_brand_reference.py  one-off download of station brands from OpenStreetMap
+.github/workflows/collect.yml  the hourly schedule (GitHub Actions)
+data/<COUNTRY>/<date>.csv      collected prices, one file per country per day
+data/collection_log.csv        one line per country per run (status + number of stations)
+```
+
+## How to run
+
+**Automatically:** nothing to do – GitHub Actions runs `run_all.py` every hour at minute 5 (UTC).
+
+**Manually on GitHub:** *Actions* tab → *Collect diesel prices* → *Run workflow* (collects all five).
+
+**On your own computer (optional):**
+```
+pip install -r requirements.txt
+python run_all.py --all
+```
+For Berlin, first set your key: `export TANKERKOENIG_API_KEY=your-key` (Mac/Linux).
+
+## Responsible collection
+
+* Only official public price data, no personal data.
+* One request per country per run (Vienna: 48 small requests with 1-second pauses).
+* Berlin and Vienna only every 3 hours; retries are limited; Tankerkönig requests are never retried.
+* Every request identifies the project (User-Agent).
+
+## Known limitations
+
+* **Vienna:** E-Control returns only the cheapest stations near each search point,
+  so Austrian prices are biased towards cheap stations.
+* **Berlin:** Tankerkönig's terms do not allow passing on the raw data, so this repository
+  is private and only aggregated German results are shared.
+* **Madrid:** the source gives one time stamp per file, not per station.
+* **Paris:** no brand in the official data; brands are matched from OpenStreetMap by location.
+* Prices include each country's taxes, so price levels between countries mainly reflect tax.
+
+## Sources and licences
+
+* France: Ministère de l'Économie – Licence Ouverte / Etalab 2.0
+* Spain: Ministerio para la Transición Ecológica y el Reto Demográfico – open data (datos.gob.es)
+* Portugal: DGEG – Preços dos Combustíveis Online
+* Germany: Tankerkönig / MTS-K – CC BY 4.0
+* Austria: E-Control Spritpreisrechner
+* Brands: © OpenStreetMap contributors – ODbL

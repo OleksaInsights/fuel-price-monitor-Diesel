@@ -1,0 +1,57 @@
+# The robot's alarm clock.
+# GitHub reads this file and runs the steps below:
+#   - automatically, every hour at minute 5 (UTC clock = Vienna time minus 1 hour)
+#   - or when you click "Run workflow" in the Actions tab (manual test: all 5 countries)
+name: Collect diesel prices
+
+on:
+  schedule:
+    - cron: "5 * * * *"        # minute 5 of every hour, every day
+  workflow_dispatch:           # adds the "Run workflow" button
+
+permissions:
+  contents: write              # allows the robot to save new data files into the repository
+
+concurrency:
+  group: collect-diesel        # never run two collections at the same time
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest     # a fresh computer at GitHub, switched on just for this run
+    timeout-minutes: 20
+    steps:
+      - name: 1. Copy the project onto the robot's computer
+        uses: actions/checkout@v4
+
+      - name: 2. Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 3. Install the one helper library (requests)
+        run: pip install -r requirements.txt
+
+      - name: 4. Collect prices
+        env:
+          TANKERKOENIG_API_KEY: ${{ secrets.TANKERKOENIG_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python run_all.py --all
+          else
+            python run_all.py
+          fi
+
+      - name: 5. Save the new data into the repository
+        if: always()
+        run: |
+          git config user.name "fuel-collector-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data to save."
+          else
+            git commit -m "Diesel snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
