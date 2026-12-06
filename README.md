@@ -33,7 +33,7 @@ collectors/portugal.py         Lisboa
 collectors/germany.py          Berlin (needs the TANKERKOENIG_API_KEY secret)
 collectors/austria.py          Wien
 tools/make_brand_reference.py  one-off download of station brands from OpenStreetMap
-.github/workflows/collect.yml  the hourly schedule (GitHub Actions)
+.github/workflows/collect.yml  the 3-hourly schedule (GitHub Actions)
 data/<COUNTRY>/<date>.csv      collected prices, one file per country per day
 data/collection_log.csv        one line per country per run (status + number of stations)
 ```
