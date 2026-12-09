@@ -95,7 +95,7 @@ def main(now=None):
         total_rows = len(rows[code])
         recent_n = sum(recent_counts)
         line = (f"  {code} {city:7} rows {total_rows:,} total / {recent_n:,} new | "
-                f"runs ok {len(ok_slots)}/{len(expected_slots) or RUNS_PER_DAY}")
+                f"runs ok {len(ok_slots)}/{max(len(expected_slots), len(ok_slots)) or RUNS_PER_DAY}")
         if recent_counts:
             line += f" | stations/run {min(recent_counts)}-{max(recent_counts)} (usual {usual:.0f})"
         if prices:
