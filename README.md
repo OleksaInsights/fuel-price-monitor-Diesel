@@ -37,7 +37,32 @@ tools/make_brand_reference.py  same download as a script (OpenStreetMap servers 
 .github/workflows/collect.yml  the 3-hourly schedule (GitHub Actions)
 data/<COUNTRY>/<date>.csv      collected prices, one file per country per day
 data/collection_log.csv        one line per country per run (status + number of stations)
+analysis/clean.py              builds the cleaned data (runs after every collection)
+analysis/brands.py             brand name harmonisation and categories
+analysis/dashboard.py          builds the dashboard and report charts
+data/clean/diesel_clean.csv    cleaned data: one row per station per snapshot
+data/clean/daily_summary.csv   one row per capital per day (Excel-friendly)
+data/clean/cleaning_log.csv    what the cleaning removed / flagged
+dashboard/index.html           interactive dashboard (download and open in a browser)
+dashboard/charts/*.png         charts for the written report
+tools/daily_report.py          daily health check of the collection
 ```
+
+## Cleaning and analysis
+
+After every collection the robot runs `analysis/clean.py` and `analysis/dashboard.py`.
+The raw data is never changed; the clean files and the dashboard are rebuilt from scratch.
+
+Cleaning: test runs before 7 Dec 2026 excluded · duplicates removed · impossible prices
+(below 0.80 or above 3.50 EUR/L) removed · unusual prices (more than max(0.30 EUR, 4 x MAD)
+from the capital's median in the same snapshot, e.g. motorway stations) **flagged and left out of the
+analysis** · brands harmonised (e.g. Total / TotalEnergies / Total Access → TotalEnergies) and
+grouped into **major / discount / supermarket / independent** · local time, weekday, part of day ·
+price change versus the station's previous snapshot.
+
+Dashboard questions: (1) price levels by capital, (2) cheapest and most expensive brands per capital,
+(3) international brands across capitals, (4) time of day, (5) weekday vs weekend,
+(6) how often prices change, (7) savings on a 50-litre tank, (8) data quality.
 
 ## How to run
 
