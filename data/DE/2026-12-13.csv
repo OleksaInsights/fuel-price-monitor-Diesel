@@ -1667,3 +1667,281 @@ run_time_utc,country,city,source,station_id,station_name,brand,address,postcode,
 2026-12-13T16:09:05+00:00,DE,Berlin,Tankerkönig / MTS-K,10c1dac6-ede3-46ba-a6fc-928349dc52bc,Sprint Berlin-Mueggelheim Gosener Damm,Sprint,Gosener Damm 13-15,12559,52.41,13.666622,diesel,1.999,,True
 2026-12-13T16:09:05+00:00,DE,Berlin,Tankerkönig / MTS-K,c1bf4b72-fa05-42b1-b983-c16aa7108d6a,Esso Tankstelle,ESSO,FUERSTENWALDER ALLEE 100,12589,52.436652,13.695944,diesel,2.109,,True
 2026-12-13T16:09:05+00:00,DE,Berlin,Tankerkönig / MTS-K,57f8f3a5-eea9-4368-b480-2298582a8437,Aral Tankstelle,ARAL,Adlergestell 748,12527,52.37881,13.644191,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,278130b1-e062-4a0f-80cc-19e486b4c024,Aral Tankstelle,ARAL,Holzmarktstraße 12/14,10179,52.514153,13.421487,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,94e70fc4-b22f-4e5a-877f-bc1082cdae81,TotalEnergies Berlin,TotalEnergies,Prenzlauer Allee 1-4,10405,52.528899,13.41808,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,594eafdd-3537-45ae-8bf0-d667aaa25454,Shell Berlin Oranienstr. 138,Shell,Oranienstr. 138,10969,52.504122,13.408138,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,813ed58c-b58d-4d17-895b-2078cb302649,Aral Tankstelle,ARAL,Prinzenstraße 29,10969,52.501896,13.409839,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,d40ad39a-73ba-476f-af0f-d8cfe3046dd7,Aral Tankstelle,ARAL,Brunnenstraße 119,13355,52.540787,13.393457,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,448e4ee6-3404-4868-b7e6-ea59a5c78eb9,Aral Tankstelle,ARAL,Skalitzer Straße 26,10999,52.498703,13.422538,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,474e5046-deaf-4f9b-9a32-9797b778f047,TotalEnergies Berlin,TotalEnergies,Margarete-Sommer-Str. 2,10407,52.530831,13.440946,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,cba00de3-9841-49ce-943c-0bcded76ba18,TotalEnergies Berlin,TotalEnergies,Chausseestr. 61-62,10115,52.537242,13.375376,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5b24dba1-c64c-4480-9943-ac3f23e43912,TotalEnergies Berlin,TotalEnergies,Tempelhofer Ufer 33-35,10963,52.500478,13.376696,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1723edea-8e01-4de3-8c5e-ca227a49e2c3,Shell Berlin Skalitzer Str. 48,Shell,Skalitzer Str. 48,10997,52.499217,13.433074,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1c4f126b-1f3c-4b38-9692-05c400ea8e61,Sprint Berlin Kniprodestr.,Sprint,Kniprodestr. 25,10407,52.53389,13.444949,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,33abf29f-9c16-4abf-a1b2-409476b42f97,Esso Tankstelle,ESSO,GNEISENAUSTR. 104-106,10961,52.492719,13.390687,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,858d8d7c-1bf2-44ed-a33b-71185fce93ff,Aral Tankstelle,ARAL,Rathenower Straße 8,10559,52.52546,13.356891,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,37ff6f07-a657-4aa8-8cfd-eedfccbffefe,Shell Berlin Paulstr. 20,Shell,Paulstr. 20,10557,52.51986,13.355243,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,579d25fd-acb9-445a-9494-f7fe0fa7ce4a,Elan Berlin,ELAN,Storkower Str. 116,10407,52.535342,13.450748,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b6a9-a095-1aa0-e100-80009459e03a,JET BERLIN STORKOWER STR. 126-130,JET,STORKOWER STR. 126-130,10407,52.534,13.45219,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,38e0e779-b0f1-46ae-a35b-09f8e37024a1,TotalEnergies Berlin,TotalEnergies,Storkower Str. 174,10369,52.52744,13.457798,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c1d9c3c2-a6de-4111-8e63-81bee1189b50,Aral Tankstelle,ARAL,Vor dem Schlesischen Tor,10997,52.496857,13.449614,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,88641cd8-5ece-473d-8b04-7a0b06ee8a2e,Shell Berlin Juelicher Str. 1,Shell,Juelicher Str. 1,13357,52.554854,13.391877,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b708-a095-1aa0-e100-80009459e03a,JET BERLIN KREUZBERGSTR. 41,JET,KREUZBERGSTR. 41,10965,52.4892,13.37444,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,6b2bd0b8-22db-424e-8547-c2abcfe06a6c,Westfehling Tankstelle GmbH,,Quitzowstrasse 33,10559,52.535335,13.350352,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,0591a60a-a167-4cc5-a200-c21d4a1e698e,Shell Berlin Berliner Str. 83,Shell,Berliner Str. 83,13189,52.556313,13.41506,diesel,1.999,,False
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c1cb3a06-ea33-471b-a151-37eba5b29597,Shell Berlin Prinzenallee 20,Shell,Prinzenallee 20,13357,52.555243,13.38423,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,78f4e4d2-355e-45d4-a02f-fd45adb5dcef,Aral Tankstelle,ARAL,Dudenstraße 19,10965,52.484894,13.381366,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,67978117-35b5-4089-a53a-9121ccfbb653,Sprint Berlin Reuter Str.,Sprint,Reuter Str. 18-19,12043,52.48449,13.429329,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ea48ea88-561e-4b5a-87e5-9402768b367e,Esso Tankstelle,ESSO,LESSINGSTR. 4,10555,52.519708,13.341412,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ae8a800a-788e-4264-8713-19053280ccbe,BERLIN - WESTHAFENSTRASSE 1,AGIP ENI,Westhafenstrasse 1,13353,52.53828412371,13.344086726212,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7d8ba49c-b9ec-4672-b76f-251b3065b9af,Elan Berlin,ELAN,Tino-Schwierzina-Str. 37,13089,52.558409,13.432754,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b4cf-a095-1aa0-e100-80009459e03a,JET BERLIN PRENZLAUER PROMENADE 42 A,JET,PRENZLAUER PROMENADE 42 A,13089,52.55961,13.42878,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,58c009f1-4250-428a-b5de-0efd4b200177,Shell Berlin Martin-Luther-Str. 29,Shell,Martin-Luther-Str. 29,10777,52.496247,13.3466,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,297fe76f-7c3d-4410-bea1-279834e6a36c,Aral Tankstelle,ARAL,Levetzowstraße 9,10555,52.521084,13.334004,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ee1660c7-66d7-4ff4-a4e5-576cb0d3f017,Aral Tankstelle,ARAL,Mühlenstraße 26,13187,52.563835,13.408001,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,Sprint Berlin Residenzstr.,Sprint,Residenzstr. 79,13409,52.55887,13.37058,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c3e4c888-767d-471e-bd5e-760eabc116c2,Aral Tankstelle,ARAL,Sonnenallee 113,12045,52.48148,13.44137,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,451ba5c2-44b6-43a9-ab1e-aa6419ae6e74,Aral Tankstelle,ARAL,Seestraße 18/19,13353,52.546402,13.345187,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,990ccdb9-db59-460b-9326-0a532a623f44,Esso Tankstelle,ESSO,MARTIN-LUTHER-STR. 67,10779,52.490066,13.34559,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,a0f35e83-2d97-4bfb-b90e-f068fe8c73e1,TotalEnergies Berlin,TotalEnergies,Indira-Gandhi-Str. 106-109,13053,52.547499,13.46808,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,fcd55ae4-58c8-4fb0-9b60-eec06dd4b746,Aral Tankstelle,ARAL,Beusselstraße 55,10553,52.530853,13.328394,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,29fbf460-4688-457c-b104-e3e52e4fc400,Shell Berlin Kaiserin-Auguste-Allee 9-9 A,Shell,Kaiserin-Auguste-Allee 9-9 A,10553,52.525562,13.32434,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-25cc-9107-e040-0b0a3dfe563c,"Berlin, Prenzlauer Promenade 68",HEM,Prenzlauer Promenade 68,13089,52.568175,13.428553,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,8953fadc-921c-4040-959c-4c6bde9d9eae,Shell Berlin Buchberger Str. 30,Shell,Buchberger Str. 30,10365,52.507044,13.485837,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,f3c0c60e-7709-486b-a7d8-eea21ad0c2d9,SB Berlin Fraunhofer Straße 33-36,SB,Fraunhofer Straße 33-36,10587,52.5144,13.3219,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ee5-b187-bc79c0a8d9ec,star Tankstelle,STAR,Prenzlauer Promenade 72-73,13089,52.568847,13.428555,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,10b14d7c-fac9-442b-8d80-b57d877d6d24,Shell Berlin Beusselstr. 44 N-Q,Shell,Beusselstr. 44 N-Q,10553,52.535574,13.324845,diesel,1.999,,False
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b660-a095-1aa0-e100-80009459e03a,JET BERLIN HERZBERGSTR. 27,JET,HERZBERGSTR. 27,10365,52.52643,13.48864,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,691e1860-c604-47c6-a568-1626d8478339,Shell Berlin Sachsendamm 90-92,Shell,Sachsendamm 90-92,10829,52.478649,13.355071,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,8a027639-18de-4314-93e1-224c4cf6b634,JET BERLIN ROMAIN-ROLLAND-STR. 13,JET,ROMAIN-ROLLAND-STR. 13,13089,52.56453,13.44722,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-25ce-9107-e040-0b0a3dfe563c,"Berlin, Romain-Rolland Str. 2",HEM,Romain-Rolland-Str. 2,13089,52.564815,13.448848,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,839b3753-1bd3-4eb8-bc0f-26fe6a33f356,Shell Berlin Bundesallee 200,Shell,Bundesallee 200,10717,52.492936,13.331354,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,09c46b5b-20c0-4dcf-a4d4-e6c67f6d5bb0,Aral Tankstelle,ARAL,Bismarckstraße 2,10625,52.51281,13.319742,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,b0d8aa54-047d-40ee-99ee-9542bcfaba63,Shell Berlin Rothenbachstr. 1,Shell,Rothenbachstr. 1,13089,52.571592,13.429518,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,73f34ee9-64ab-4009-a092-575ce13ce326,TotalEnergies Berlin,TotalEnergies,Schoeneberger Str 17,12103,52.470148,13.371984,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7cbddee6-be90-4954-b392-19467cdbd1e4,Shell Berlin Damerowstr. 22/23,Shell,Damerowstr. 22/23,13187,52.57286,13.421184,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2020d9be-d9db-456f-9bd1-c72f3ad5d279,Aral Tankstelle,ARAL,Schöneberger Straße 19-20,12103,52.470024,13.371043,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c9dc3f9b-e10a-47b4-a3fe-451b2cb1daad,Aral Tankstelle,ARAL,Frankfurter Allee 214,10365,52.51144,13.493861,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,b3c8a1cf-a877-4367-87f6-0f4894742501,Aral Tankstelle,ARAL,Residenzstraße 29,13409,52.568314,13.361864,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ee5-a8e8-3d3efcc90710,star Tankstelle,STAR,Berliner Allee 257,13088,52.560806,13.467082,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,67da24c9-84ef-4505-8e4b-d1c72e9554ce,Sprint Berlin Lietzenburger Str.,Sprint,Lietzenburger Str. 97,10719,52.499493,13.31931,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,057a6924-d3a7-4ff3-8c9e-1be2e52c3142,Sprint Berlin Blankenburger Str.,Sprint,Blankenburger Str. 96-99,13089,52.57132,13.442825,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b477-a095-1aa0-e100-80009459e03a,JET BERLIN SIEGFRIEDSTR. 179,JET,SIEGFRIEDSTR. 179,10365,52.52139,13.49912,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-8e5fec1a0d35,star Tankstelle,STAR,Siegfriedstraße 170,10365,52.524395,13.499269,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51863198-2987-48b8-aa2e-dd949bc403dc,TotalEnergies Berlin,TotalEnergies,Bulgarische Str. 9,12435,52.483773,13.478669,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,49d45108-e566-470e-aa7e-fd3c6590c683,Shell Berlin Manteuffelstr. 6-7,Shell,Manteuffelstr. 6-7,12103,52.464698,13.377153,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,b35a4dd6-fb1e-4acc-aed9-9af0bb0c6c3e,Shell Berlin Hauptstr. 91,Shell,Hauptstr. 91,12159,52.476001,13.341226,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-257b-9107-e040-0b0a3dfe563c,"Berlin, Straße vor Schönholz 3",HEM,Straße vor Schönholz 3,13158,52.576524,13.378789,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b4e0-a095-1aa0-e100-80009459e03a,JET BERLIN KARL-MARX-STR. 259-263,JET,KARL-MARX-STR. 259-263,12057,52.46579,13.44277,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,309acc6e-a0da-4a96-bb7f-5f68f06065b3,Shell Berlin Karl-Marx-Str. 267,Shell,Karl-Marx-Str. 267,12057,52.465242,13.443165,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,6ab6f8d4-e9f1-4c73-8a20-852b8cd73bc4,Aral Tankstelle,ARAL,Hauptstraße 86,12159,52.474113,13.338869,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-24c8-9107-e040-0b0a3dfe563c,"Berlin, Berliner Allee 320",HEM,Berliner Allee 320,13088,52.565454,13.472317,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-aaf1f2c40d43,star Tankstelle,STAR,Malchower Chaussee 1,13088,52.56616,13.471278,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,0078a29d-7ef3-4425-9b07-fafa3925af1e,Esso Tankstelle,ESSO,HOLLAENDER STR. 52,13407,52.564594,13.335623,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,9209bab7-f487-4776-9f47-5ddbf7aebc97,Aral Tankstelle,ARAL,Grenzallee 6,12057,52.469044,13.461875,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,SB-Markttankstelle Berlin Bessemer Str.,Supermarkt-Tankstelle,Bessemer Str. 57,12103,52.46275,13.367119,diesel,1.979,,False
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c7565063-01dd-4181-82a9-a9012f2380ae,Q1 Tankstelle,Q1,Blankenburger Straße 36,13156,52.582,13.4096,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ee5-b791-639597361b11,ORLEN Express Tankstelle,ORLEN Express,Otto-Suhr-Allee 132,10585,52.518904,13.302904,diesel,1.979,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,12e6b614-87d4-4413-afd2-7dd783505ee8,Hans Engelke Energie OHG,,Tempelhofer Weg 10,12099,52.458705,13.422004,diesel,2.058,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,3cf8cf3f-5d53-40d5-ab3e-31d3a24f90cd,KP Petrol GmbH,bft-Tankstelle,Kapweg 2,13405,52.56175,13.32875,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,d92ca5b1-c981-4e22-b762-e6097075940d,Aral Tankstelle,ARAL,Blissestraße 21,10713,52.484325,13.320671,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,de2e2b16-448e-439a-a544-b45c685431ae,TotalEnergies Berlin,TotalEnergies,Wackenbergstr. 2,13156,52.582894,13.404284,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,85a9065b-7306-4e39-b818-b240b1f223dd,Aral Tankstelle,ARAL,Scharnweberstraße 12-13,13405,52.563374,13.329887,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,064554c1-d960-444e-bc1b-0a0449711e44,Shell Berlin Kaiser-Friedrich-Str. 95,Shell,Kaiser-Friedrich-Str. 95,10585,52.515933,13.301201,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-6d89eb120d20,star Tankstelle,STAR,Kaiser-Friedrich-Straße 102,10585,52.517333,13.300963,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7d1662e8-1f17-4332-b790-6dacc044a0a3,Aral Tankstelle,ARAL,Kaiser-Friedrich-Str. 45 B,10627,52.50778,13.301586,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b703-a095-1aa0-e100-80009459e03a,JET BERLIN KURT-SCHUMACHER-DAMM 36,JET,KURT-SCHUMACHER-DAMM 36,13405,52.56117,13.32417,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-25af-9107-e040-0b0a3dfe563c,"Berlin, Saatwinkler Damm 62",HEM,Saatwinkler Damm 62,13627,52.547394,13.309628,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,a5b33c1b-c346-444b-8689-8c8087834dcb,TotalEnergies Berlin,TotalEnergies,Am Feuchten Winkel 11,13127,52.582052,13.43239,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7d5bdc50-efca-428b-90fd-c653ba7f3b66,Aral Tankstelle,ARAL,Westfaelische Straße 9-10,10709,52.49251,13.309285,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed5-a6a1-930ae49a5411,star Tankstelle,STAR,Hansastraße 199,13088,52.558862,13.491732,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c25b41ba-fb14-4126-9820-67c63956629c,TotalEnergies Berlin,TotalEnergies,Britzer Damm 60-62,12347,52.457048,13.436356,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,834adf75-8c11-40ab-ac61-7f199cc3b98f,Shell Berlin Hohenzollerndamm 41,Shell,Hohenzollerndamm 41,10713,52.488755,13.306973,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,308786e0-9dfd-4f90-b0a3-dd6ab1ce9f97,Aral Tankstelle,ARAL,Pasewalker Straße 110,13127,52.58615,13.429928,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2d305897-e4a6-4f3f-b925-6d755293d9e7,TotalEnergies Berlin,TotalEnergies,Arnulfstr. 98-99,12105,52.455578,13.367255,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,01f3c507-57b8-4938-9266-4c441f2ffee8,Shell Berlin Ollenhauerstr. 101,Shell,Ollenhauerstr. 101,13403,52.571018,13.329978,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-8f11d216cd35,star Tankstelle,STAR,Hansastraße 220,13051,52.55996,13.49641,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,81f1b85f-4463-48b6-8856-1144622984da,Aral Tankstelle,ARAL,Roedernallee 179,13407,52.57913,13.346392,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,Sprint Berlin Mecklenburgische Str.,Sprint,Mecklenburgische Str. 76,10713,52.479774,13.312765,diesel,2.029,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b57f-a095-1aa0-e100-80009459e03a,JET BERLIN RHINSTR. 240,JET,RHINSTR. 240,13055,52.54725,13.50949,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,0161d940-ebc3-4b74-a513-89322bef9e76,Q1 Tankstelle,Q1,Mariendorfer Damm 11-13,12109,52.4519,13.385,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ade023de-dad0-40e7-bcc3-0a25e9a85c77,TotalEnergies Berlin,TotalEnergies,Rhinstr. 175,13053,52.536691,13.51541,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-9326bdff0d38,star Tankstelle,STAR,Rhinstraße 47,10315,52.522687,13.519067,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c280d78b-ac17-b558-0dd5-814329a01f95,Esso Tankstelle,ESSO,BUSCHKRUGALLEE 84-92,12359,52.45582,13.44954,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5f0a857d-a161-40bf-a3a0-28e564951ec2,Bavaria Petrol,Bavaria Petrol,Heilbronner Straße 14-15,10711,52.50183,13.294388,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,285aaf2a-f363-4c83-9fd2-4c9cc34833b2,TotalEnergies Berlin,TotalEnergies,Ribnitzer Str. 42,13051,52.565599,13.491795,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5e2048bb-5930-473d-a1eb-98b56934286b,TotalEnergies Berlin,TotalEnergies,Rhinstr. 52,12681,52.518378,13.520045,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,32f0afb4-754d-4ed9-af3c-26fc210d306f,Sprint Berlin Körnerstr.,Sprint,Körnerstr. 48 a,12157,52.46443,13.334517,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,eb122029-e957-4417-b06d-5d2d168e05a2,Shell Berlin Rummelsburger Landstr. 16,Shell,Rummelsburger Landstr. 16,12459,52.480922,13.502139,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e77d4685-53bf-4241-9cbe-2dd8feaea93a,Shell Berlin Tempelhofer Weg 102,Shell,Tempelhofer Weg 102,12347,52.450566,13.43448,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,bd3536ff-83ee-4055-a5e8-0dc891dc2ea6,Esso Tankstelle,ESSO,MARIENDORFER DAMM 44,12109,52.448913,13.384674,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-9f68394dcd3d,star Tankstelle,STAR,Gehrenseestraße 10,13053,52.550769,13.51377,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5f379d51-e2c8-47d8-bf3e-807e7f3737a7,TotalEnergies Berlin,TotalEnergies,Landsberger Allee 376,12681,52.535395,13.522849,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2649945f-a5f3-4eec-b250-8a3833de4e59,Shell Berlin Bergstr. 31/32,Shell,Bergstr. 31/32,12169,52.458362,13.33886,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,95bfae72-560c-431f-82a1-6cf73a1ef456,TotalEnergies Berlin,TotalEnergies,Spaethstr. 158,12359,52.453111,13.456709,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,a83c2eae-4dd5-4cab-8172-d50ca036589a,"BERLIN, DIETZGENSTRASSE",AGIP ENI,Dietzgenstr. 127,13158,52.594683874958,13.402918946082,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-2580-9107-e040-0b0a3dfe563c,"Berlin, Attilastr. 124",HEM,Attilastr. 124,12105,52.449086,13.366024,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1ca3b827-3d5c-4037-b3ff-d5f6a0e72bb0,Shell Berlin Scharnweberstr. 79/81,Shell,Scharnweberstr. 79/81,13405,52.567767,13.309796,diesel,1.999,,False
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,bf2c17e7-5ce8-4ed4-8c86-d3af09e18ef5,Aral Tankstelle,ARAL,Kurfuerstendamm 128,10711,52.495804,13.287605,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,45f674b4-f27e-4fe8-8b2d-0a94e230418a,Shell Berlin Letterhausweg 2,Shell,Letterhausweg 2,13627,52.534381,13.283034,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,3f994deb-104c-46e0-995b-f6806c3143d9,Aral Tankstelle,ARAL,Messedamm 6,14057,52.5096,13.281325,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2785a39e-faaa-4575-83d9-311e4c70b2b9,Aral Tankstelle,ARAL,Britzer Damm 202-204,12347,52.44537,13.433414,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b47d-a095-1aa0-e100-80009459e03a,JET BERLIN AM TIERPARK 126,JET,AM TIERPARK 126,10319,52.49507,13.52445,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,0dfc9f27-f9fe-40e6-b9ac-48317fba274d,Aral Tankstelle,ARAL,Suedwestkorso 36 A,14197,52.468437,13.311289,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-24ce-9107-e040-0b0a3dfe563c,"Berlin, Alt-Friedrichsfelde 61",HEM,Alt-Friedrichsfelde 61,10315,52.509626,13.531036,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ddc143a0-49b2-40a9-a6de-29c009a6c1c1,Esso Tankstelle,ESSO,HUBERTUSALLEE 1-3,14193,52.494197,13.284873,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-6dbab19bed20,star Tankstelle,STAR,Steglitzer Damm 77,12169,52.449871,13.350067,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,19adfb9d-003d-4e7c-abd9-351d5ca521b6,Shell Berlin Kaiserdamm 34,Shell,Kaiserdamm 34,14057,52.510033,13.277142,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,220661c8-e1f3-4308-8a02-85248dd58d76,Aral Tankstelle,ARAL,"Köpenicker Landstr. 294,",12437,52.464703,13.496992,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2621d571-e8f3-40c6-881f-b9fd3415ed9e,TotalEnergies Berlin,TotalEnergies,Eichborndamm 91,13403,52.576415,13.314502,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,4a725372-f8e1-4144-a017-c47626eaf9a6,Avus,ARAL,A 115,14055,52.501358,13.27712,diesel,2.579,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2de1cdfb-7cd5-4c00-846b-1f3d3a668f06,ENI,AGIP ENI,Dannenwalder Weg 69,13439,52.591690698103,13.346440968099,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,70c81159-72e1-4063-a485-fc4d95dca0ca,Shell Berlin Spandauer Damm 151,Shell,Spandauer Damm 151,14050,52.519184,13.272248,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7d979083-b588-4513-81a1-86451ce5c7a0,Aral Tankstelle,ARAL,Märkische Allee 155,12681,52.532024,13.536305,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5c881fbf-572e-4b35-b9c4-fccd66c11916,Aral Tankstelle,ARAL,Alt-Friedrichsfelde 64,12683,52.510315,13.538487,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,414b6e59-7913-4d20-b7fe-f77d917e0c77,Shell Berlin Oranienburger Str. 61,Shell,Oranienburger Str. 61,13437,52.589884,13.334643,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,517d50ad-c20a-451a-9683-42b3038656a3,Sb Berlin Marzahn Märkische Allee 61,SB,Märkische Allee 61,12681,52.5217,13.5404,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,68235d5e-60f6-40ed-9e66-b5ea60adc1dd,Shell Berlin Berliner Str. 32,Shell,Berliner Str. 32,13127,52.600956,13.432466,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed5-b4ff-3c304f8bcda6,star Tankstelle,STAR,Pablo-Picasso-Straße 50,13057,52.557094,13.527107,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-24ca-9107-e040-0b0a3dfe563c,"Berlin, Wittestr. 16",HEM,Wittestr. 16,13509,52.577588,13.306636,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,43d61d80-bf9f-4dd6-80e5-4cc58702c9fc,Esso Tankstelle,ESSO,WILHELMSRUHER DAMM 160,13435,52.59653,13.346873,diesel,2.029,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,d7cbdead-65f0-44a5-b8c1-15989e230549,Shell Berlin Mariendorfer Damm 170/172,Shell,Mariendorfer Damm 170/172,12107,52.436144,13.388401,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c55ab696-94d3-4dee-b728-afde19032c78,Aral Tankstelle,ARAL,Reichsstraße 13-14,14052,52.513645,13.266036,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ce241717-2a15-1ed7-b6f3-400377904e8b,JET BERLIN HAUPTSTR. 70 A,JET,HAUPTSTR. 70 A,13127,52.60369,13.43233,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,f521427a-e115-4664-ad12-f8ae37f5b001,Shell Berlin Karower Damm 35,Shell,Karower Damm 35,13129,52.596697,13.466498,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,a2579857-ae4f-4a1e-b72d-b456f068a03b,Aral Tankstelle,ARAL,Schnellerstraße 20,12439,52.45982,13.504415,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,81f0bcf4-79f6-4c32-9845-8b31129e8885,Aral Tankstelle,ARAL,Mariendorfer Damm 195,12107,52.434036,13.390571,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,d3b61144-df3a-44fd-8e66-2ce0ebd4e796,Aral Tankstelle,ARAL,Schlossstraße 63-64,12165,52.45308,13.315076,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,dea1b192-e5ff-4d70-9791-689ef5c65247,Sprint Berlin Grüner Weg,Sprint,Grüner Weg 75,12359,52.438503,13.452542,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,d5bcbb8b-47a9-4060-9457-b90d2488319c,Aral Tankstelle,ARAL,Kaiser-Wilhelm-Straße 117,12247,52.43983,13.351252,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,52293830-5847-06d0-e100-80009459e02c,JET BERLIN HOLZHAUSER STR. 34,JET,HOLZHAUSER STR. 34,13509,52.57837,13.2992,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,59d037f4-80f7-4ff1-8a77-6c690585f659,Access Berlin,Access,Reichsstr. 86,14052,52.514909,13.262436,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,341c9b9a-3e55-4405-8bbe-6f31ef949ea7,Shell Berlin Grossbeerenstr. 82-88,Shell,Grossbeerenstr. 82-88,12107,52.43349,13.377298,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,4cda8f83-88e0-47c0-9a38-616f0504d76c,Aral Tankstelle,ARAL,Hohenzollerndamm 97,14199,52.475887,13.279162,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,8a7a3916-0deb-46ba-bef9-4531c0cb1c7c,TotalEnergies Berlin,TotalEnergies,Heerstr. 35-37,14055,52.508358,13.260575,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,10ba80a5-b028-497c-b94e-8e247e487a12,Sun Wittenau,SUN,Oranienburger Strasse 181,13437,52.598719,13.331994,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-6e844f9e6d20,star Tankstelle,STAR,Königin-Luise-Straße 22a,14195,52.45751,13.297791,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,62a8e2c0-abf3-4716-9cd9-d145e112c585,Shell Berlin Rudower Str. 102,Shell,Rudower Str. 102,12351,52.435962,13.465448,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ce8685d4-7249-477e-8bb3-04eb69e6bb44,Aral Tankstelle,ARAL,Berliner Straße 67,13507,52.581387,13.291377,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1b599ba4-a1b5-4689-b98f-24b11b681e55,Union Zapfstelle Berlin,Union Zapfstelle,Michael-Brückner-Str. 26-31,12439,52.453798,13.513042,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b4ad-a095-1aa0-e100-80009459e03a,JET BERLIN MAERKISCHE ALLEE 246,JET,MAERKISCHE ALLEE 246,12679,52.5519,13.5499,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b6a4-a095-1aa0-e100-80009459e03a,JET BERLIN MICHAEL- BRUECKNER- STR. 25,JET,MICHAEL- BRUECKNER- STR. 25,12439,52.45332,13.51384,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056a9-779e-1ee9-81a5-0ae97d8d86da,ORLEN Tankstelle,ORLEN,Mariendorfer Damm 306,12107,52.425911,13.394271,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-99abbf748d3b,star Tankstelle,STAR,Johannisthaler Ch. 263-273,12351,52.431854,13.460731,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-2596-9107-e040-0b0a3dfe563c,"Berlin, Schönerlinder Str. 60-61",HEM,Schönerlinder Str. - 6061,13127,52.613244,13.433304,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,54407762-2af9-4bd5-9179-f74dcb994f45,Aral Tankstelle,ARAL,Märkische Allee 248,12679,52.553734,13.551587,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,3df48270-cb19-43ef-8954-fdb96ceb2536,Sprint Berlin Rudower Str.,Sprint,Rudower Str. 150,12351,52.433167,13.471164,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2c21b856-4850-0952-e100-00000630df04,ENI,AGIP ENI,Belßstr. 51,12249,52.427305,13.365091,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7c6a13f6-12a8-4619-a7ab-2c3c9dbab28b,Aral Tankstelle,ARAL,Berliner Straße 24,13507,52.584373,13.287744,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,86c5d496-140d-4920-a085-721f4b9697fb,Esso Tankstelle,ESSO,KAISER-WILHELM-STR. 34,12247,52.432253,13.33814,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed5-acf9-0fb3bfc501a5,star Tankstelle,STAR,Altentreptower Straße 2,12683,52.513327,13.563785,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2ec1170e-d5c1-07d2-a767-a445c441d550,TopTank Tankstelle,TopTank,MARIENDORFER DAMM 341,12107,52.423088,13.39677,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,32059cff-d7cc-4375-8c54-2f2ffcb3ebfa,Sprint Berlin Otternbuchtstr.,Sprint,Otternbuchtstr. 37,13599,52.5375,13.24748,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1c002618-6ca6-4faf-9752-688a83b5e818,Shell Berlin Johannisthaler Chaussee 411,Shell,Johannisthaler Chaussee 411,12351,52.42493,13.442476,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,40066e8e-fd1c-4ccc-8c47-bee5d1bed07e,Shell Berlin Buckower Damm 225,Shell,Buckower Damm 225,12349,52.423594,13.437216,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b5f0-a095-1aa0-e100-80009459e03a,JET BERLIN KOEPENICKER STR. 108,JET,KOEPENICKER STR. 108,12683,52.49605,13.56292,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b57e-a095-1aa0-e100-80009459e03a,JET BERLIN ELISABETHSTR. 111,JET,ELISABETHSTR. 111,12683,52.53492,13.56608,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-24cb-9107-e040-0b0a3dfe563c,"Berlin, Zabel-Krüger-Damm 20",HEM,Zabel-Krüger-Damm 20,13469,52.608667,13.327813,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2dfc81ca-f872-4527-be2e-fc127cbbd123,Aral Tankstelle,ARAL,Gartenfelder Straße 71,13599,52.543568,13.243265,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed5-a7ce-94793a301eaf,star Tankstelle,STAR,Waidmannsluster Damm 54,13509,52.598174,13.298843,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,01abf2e9-84e2-4328-936f-9958c7c733a8,Esso Tankstelle,ESSO,UNTER DEN EICHEN 67-69,12203,52.445174,13.291825,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1b25d42b-65e8-4724-a801-6a921b273aa7,Aral Tankstelle,ARAL,Drakestraße 26a,12205,52.44085,13.299431,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,415db6d8-0a8e-4c1a-8dd7-326903e0a0c9,Aral Tankstelle,ARAL,Neuköllner Straße 219,12357,52.42863,13.479837,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,799ebee7-838a-4f8d-8f9b-2f8b0255107d,TotalEnergies Berlin,TotalEnergies,Landsberger Allee 526,12681,52.54486,13.569022,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5c5a87c7-bc04-41b4-8b81-733a9ab2db96,Esso Tankstelle,ESSO,FRITZ-ERLER-ALLEE 154,12353,52.425434,13.474281,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,40a5a76a-b60f-49eb-8930-38308772afec,Shell Berlin Koenigsberger Str. 8,Shell,Koenigsberger Str. 8,12207,52.429599,13.322023,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b5dc-a095-1aa0-e100-80009459e03a,JET BERLIN CHARLOTTENBURGER CH. 47,JET,CHARLOTTENBURGER CH. 47,13597,52.5271,13.23407,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,bbbd8a3d-5e93-4ba3-6592-489aa2e6aa14,CleanCar AG NL116,CleanCar,Charlottenburger Chaussee 51 - 55,13597,52.527451,13.232763,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-9d9e89b4cd3c,star Tankstelle,STAR,Oraniendamm 28,13469,52.6111,13.318869,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1a17ea7a-43c3-36f5-3303-2fb91014e656,Esso Tankstelle,ESSO,NEUKÖLLNERSTR 250-266,12357,52.425937,13.482317,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ee5-9b87-ce914e3550e4,star Tankstelle,STAR,Adlergestell 121,12439,52.445462,13.527143,diesel,1.989,,False
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,38313b7f-d78d-4d61-9c57-dfd5765f7952,Esso Tankstelle,ESSO,MARIENFELDER CHAUSSEE 171,12349,52.414372,13.402286,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-6e381992cd20,star Tankstelle,STAR,Königsberger Straße 25a,12207,52.430139,13.312692,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,1c3cf9b2-d3bc-4aac-924a-3afe07bfc6f4,Sprint Berlin Landsberger Allee,Sprint,Landsberger Allee 534,12681,52.546337,13.574123,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,9a0eb832-f276-47cb-92ed-5aa588da780e,Sprint Berlin Barnackufer,Sprint,Barnackufer 25,12207,52.42992,13.312081,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,b836a639-67ae-4265-80e1-07fe48775ed1,BERLIN - GUELZOWER STR. 15A,AGIP ENI,Guelzower Str. 15A,12619,52.514442026429,13.581900719961,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-255b-9107-e040-0b0a3dfe563c,"Berlin, Berliner Str. 140",HEM,Berliner Str. 140,13467,52.613348,13.315172,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b4d4-a095-1aa0-e100-80009459e03a,JET BERLIN BUCKOWER CHAUSSEE 36-42,JET,BUCKOWER CHAUSSEE 36-42,12277,52.41218,13.3877,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,335670ce-e425-44f1-b9d5-17e0c1404b12,Esso Tankstelle,ESSO,CHEMNITZER STR. 179/181,12621,52.48944854,13.57581049,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,50d2feb7-90d7-4f2f-b74d-d46d7baccb44,Aral Tankstelle,ARAL,Heerstraße 136,14055,52.50708,13.227781,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,8484cd59-8550-4970-a71f-a695f7971095,TotalEnergies Berlin,TotalEnergies,Neukoellner Str. 294,12357,52.4222,13.487083,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,cd74cb4d-9127-4d6a-8b86-7dbdb44281fd,BERLIN-MARZAHN,AGIP ENI,Ahrensfelder Chaussee 152,12689,52.572287871058,13.564906878666,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,98bdb5f5-dff3-4451-a49d-ff444d4678bf,Elan Berlin,ELAN,Adlergestell 179,12489,52.441454,13.533086,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-aba199748d43,star Tankstelle,STAR,Hildburghauser Straße 7,12279,52.412786,13.359043,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,53ace41c-0bc3-4e44-8c8e-f3e8f0b0f073,Sprint Berlin Hildburghauser Str.,Sprint,Hildburghauser Str. 27,12279,52.41315,13.355078,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-25a2-9107-e040-0b0a3dfe563c,"Berlin, Kaulsdorfer Str. 124-126",HEM,Kaulsdorfer Str. - 124126,12555,52.471978,13.57143,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,cfee80b5-e9b2-4813-af32-12421dfd29cd,Sb Berlin Alt-Kaulsdorf 45/49,SB,Alt-Kaulsdorf 45/49,12621,52.505445,13.587939,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,da124130-09ff-42fe-b2c9-1146fe002149,Aral Tankstelle,ARAL,An der Wuhlheide 240-242,12459,52.45521,13.555774,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,23652c17-e7ef-432a-9e76-4316ccbde976,Shell Berlin Am Juliusturm 33,Shell,Am Juliusturm 33,13599,52.536639,13.221841,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-24c9-9107-e040-0b0a3dfe563c,"Berlin, Lichterfelder Ring 96",HEM,Lichterfelder Ring 96,12279,52.412346,13.347266,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-6d1d63fd4d20,star Tankstelle,STAR,Finckensteinallee 133,12205,52.432513,13.286745,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,43b2c5ef-a0ad-4604-85d9-13c1b0b326c7,TotalEnergies Berlin,TotalEnergies,Hildburghauser Str. 222,12209,52.419154,13.319371,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,45936520-e830-4578-a3cb-188053b90765,Shell Berlin Hermsdorfer Damm 141-143,Shell,Hermsdorfer Damm 141-143,13467,52.616078,13.300634,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,24cd8191-2e79-47ec-bd9a-99721a871daa,SPREVES,SPREVES,Hermsdorfer Damm 180,13467,52.619373,13.304075,diesel,2.029,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,a2f96cc4-b858-463d-bd93-b3056e81fcaa,Esso Tankstelle,ESSO,HERMSDORFER DAMM 221,13467,52.622566,13.312269,diesel,2.039,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ac011d66-ff3d-4b76-b079-b6622d8e6aa5,Shell Berlin Lindenstr. 21,Shell,Lindenstr. 21,12555,52.455202,13.567291,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,163f01c1-13be-42c2-b9ac-2c2764ea9779,Esso Tankstelle,ESSO,RUHLEBENER STR. 185,13597,52.527434,13.210224,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,2ad322ee-548f-4606-8c45-8665e898fd39,TotalEnergies Berlin,TotalEnergies,Berliner Str 15A,14169,52.436134,13.26584,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,a9e8fcc3-ba9d-4981-a7df-2b11f091fad8,Esso Tankstelle,ESSO,BERLINER STR. 20-22,14169,52.435687,13.266519,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,905d4775-754e-4b38-baca-89c98fad1d1a,Sprint Berlin Ruhlebener Str.,Sprint,Ruhlebener Str. 1 A,13597,52.529285,13.20718,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,76c149d3-c19c-411d-9929-999ca73edece,TotalEnergies Berlin,TotalEnergies,Oberspreestr. 138,12555,52.4458,13.56179,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,735a2db4-8f05-4118-819a-d6689a23db0c,BERLIN - OSTPREUSSENDAMM 89,AGIP ENI,Ostpreussendamm 89,12207,52.41503210613,13.30259408705,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,32067176-94df-4b22-b314-d8696b41a809,ENI,AGIP ENI,Adlergestell 289 A,12489,52.431973788044,13.546518992104,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,49a9d3c7-88e5-4f73-814c-dcfb3c7ec35a,Shell Berlin Stendaler Str. 176,Shell,Stendaler Str. 176,12627,52.5454,13.603985,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,718913e3-0f0d-4073-9b78-5696c9207068,TotalEnergies Berlin,TotalEnergies,Habichtstr. 11-13,13505,52.585858,13.231867,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,641cc770-8daa-44bd-89cb-2d34e10cb872,TotalEnergies Berlin,TotalEnergies,Argentinische Allee 49,14163,52.444481,13.242491,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,d590310c-e209-46b2-bfe7-dacc6148e1f1,TotalEnergies Berlin,TotalEnergies,Streitstr. 84,13587,52.55424,13.207408,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,3bddb178-2d83-40a3-8027-8f651e90c0e3,Sprint Berlin Barnetstr.,Sprint,Barnetstr. 67a,12305,52.394814,13.400066,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-24cc-9107-e040-0b0a3dfe563c,"Berlin, Adlergestell 305",HEM,Adlergestell 305,12489,52.430569,13.549101,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,4a77f092-7ee2-417b-ba14-266b54230092,SPREVES,SPREVES,Friedrichshagener Str. 4,12555,52.45243,13.57849,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ec18e7d5-8776-49a3-a445-8eac7d2a7f66,Shell Berlin Hultschiner Damm 129/131,Shell,Hultschiner Damm 129/131,12623,52.486536,13.604069,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5d8c8a4c-bce7-4d28-ae12-0d61a971c5cc,Shell Berlin Streitstr. 19,Shell,Streitstr. 19,13587,52.558899,13.208409,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed5-afd3-7ff1263fc642,star Tankstelle,STAR,Alt-Mahlsdorf 117,12623,52.504617,13.611061,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,3615a7ea-35d6-4d4f-a790-b8c4a1027b8e,CleanCar AG NL127,CleanCar,Glienicker Weg 182,12489,52.43069,13.552521,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b590-a095-1aa0-e100-80009459e03a,JET BERLIN GLIENICKER WEG 105,JET,GLIENICKER WEG 105,12489,52.43497,13.55938,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7347dd32-bfa1-470a-a6ee-2a2c95ad9af5,Aral Tankstelle,ARAL,Falkenseer Damm 16,13585,52.542747,13.199304,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-6ed90c618d20,star Tankstelle,STAR,Heiligenseestraße 28,13503,52.601736,13.243381,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,057827cd-6583-4a3a-a461-f8546073fd02,Sun Klosterstr.,SUN,Klosterstr. 20,13581,52.52943,13.19517,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-255a-9107-e040-0b0a3dfe563c,"Berlin, Alt-Mahlsdorf 40",HEM,Alt-Mahlsdorf 40,12623,52.505146,13.616803,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,9f07b69b-4b15-4852-9c60-5d293c6cadc5,Sprint Berlin Seegefelder Str.,Sprint,Seegefelder Str. 41,13583,52.536163,13.191189,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e299aecc-2b21-4891-9f18-0056139bcb81,Sprint Berlin Potsdamer Str.,Sprint,Potsdamer Str. 11,14163,52.433292,13.242517,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b6ff-a095-1aa0-e100-80009459e03a,JET BERLIN BELLEVUESTR. 14,JET,BELLEVUESTR. 14,12555,52.45434,13.59227,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,70b97795-49e1-4713-aa94-7fa0bd93070c,BERLIN-HELLERSDORF - ALT MAHLSDORF,AGIP ENI,Alt Mahlsdorf 94,12623,52.504147905822,13.619813276838,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ce241717-dafc-1ed8-98d7-438b75e6dc48,JET BERLIN GOERZALLEE 281,JET,GOERZALLEE 281,14167,52.41334,13.27782,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-6d53a37c0d20,star Tankstelle,STAR,Teltower Damm 164,14167,52.419188,13.264386,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,be9e82a0-b2f1-45c0-80b9-699bde1b4d30,Esso Tankstelle,ESSO,LICHTENRADER DAMM 274,12305,52.387691,13.40843,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,ba57bcbc-7b94-4d3a-896f-21ff77773667,Shell Berlin Bahnhofstr. 1,Shell,Bahnhofstr. 1,12305,52.386922,13.407901,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,0b42f2f7-3110-4878-a1fe-daf51041a464,Aral Tankstelle,ARAL,Potsdamer Chaussee 6,14163,52.43311,13.238092,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,5ffe1e13-ef40-4695-aeb2-4612d58fac17,Esso Tankstelle,ESSO,HEERSTR. 285,13595,52.514924,13.185008,diesel,2.019,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-24cd-9107-e040-0b0a3dfe563c,"Berlin, Riesaer Str. 121",HEM,Riesaer Str. 121,12627,52.53023,13.62457,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,852f0efc-cf31-4151-939b-6553f66302b5,TotalEnergies Berlin,TotalEnergies,Alt Mahlsdorf 60,12623,52.504209,13.624332,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51d4b471-a095-1aa0-e100-80009459e03a,JET BERLIN BRUNSBUETTELER DAMM 87-89,JET,BRUNSBUETTELER DAMM 87-89,13581,52.53379,13.18503,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed5-a685-79a3266e48f2,star Tankstelle,STAR,Adlergestell 391,12527,52.423702,13.55947,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-641db1c24d1d,star Tankstelle,STAR,Brunsbütteler Damm 82-102,13581,52.534388,13.184014,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,4d69f7de-27be-4c31-b677-acd7c884aa00,TotalEnergies Berlin,TotalEnergies,Heerstr. 324,13593,52.516812,13.180058,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ee5-a980-090160c05099,star Tankstelle,STAR,Gatower Straße 173,13595,52.504686,13.180468,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,defadb89-ee11-459a-9ce5-416df31ee2e8,Shell Berlin Heerstr. 326-328,Shell,Heerstr. 326-328,13593,52.517045,13.179017,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,8cb9d3bb-31aa-4939-9484-a7ded6e472f5,TotalEnergies Berlin,TotalEnergies,Zepernicker Str. 9-10,13125,52.640982,13.514269,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e1a15081-25cb-9107-e040-0b0a3dfe563c,"Schönefeld, Waltersdorfer Chaussee",HEM,Waltersdorfer Chaussee 24,12529,52.399621,13.516635,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,8b9d38b9-86bb-4099-9236-d4370e2ecd97,Aral Tankstelle,ARAL,Heerstraße 325,13593,52.516533,13.177826,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,005056ba-7cb6-1ed2-bceb-99e3f54b4d3b,star Tankstelle,STAR,Lindenthaler Allee 42,14163,52.431354,13.230447,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,cebbe420-bcf3-4db8-9099-c52b783e2158,Esso Tankstelle,ESSO,FALKENSEER CHAUSSEE 50,13583,52.549044,13.17897,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,e4b2aa05-221a-4e5a-ba75-5f6673b75741,Shell Berlin Wendenschlossstr. 292,Shell,Wendenschlossstr. 292,12557,52.429248,13.584005,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c62e9ad4-918d-43b6-95f4-c276d2a77cab,Shell Berlin Potsdamer Chaussee 24,Shell,Potsdamer Chaussee 24,14129,52.429717,13.22338,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,29462a90-0092-437c-a287-ea4aa611c1c3,Shell Berlin Ruppiner Chaussee 339,Shell,Ruppiner Chaussee 339,13503,52.620716,13.235848,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,eec777c6-0c58-4e20-a37e-e4eb1a342982,Elan Berlin,ELAN,Fuerstenwalder Damm 418,12587,52.45479,13.616859,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,644d157d-1678-4320-88bb-e8464abf28d4,Esso Tankstelle,ESSO,WASSMANNSDORFER CHAUSSEE 6,12529,52.387086,13.50451,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,9a770cfe-1d94-4dfd-9e82-454e33a25144,Sprint Berlin Fürstenwalder Damm,Sprint,Fürstenwalder Damm 445,12587,52.45627,13.62115,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,51df69e1-03e1-0f50-e100-80009459e038,JET SCHOENEFELD WASSMANNSDORFER CHAUSSEE 20,JET,WASSMANNSDORFER CHAUSSEE 20,12529,52.38571,13.50124,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,403be9a4-04fb-4bd0-9b52-ca1cfb8490c5,TotalEnergies Berlin,TotalEnergies,Adlergestell 543,12527,52.414343,13.572973,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c1a1a169-d0b9-4e6a-a9a0-a44c4065e8f7,Aral Tankstelle,ARAL,Schützenstraße 11,12529,52.394825,13.533624,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,7c1298d4-e08c-0d75-ad02-37b628838f7d,Esso Tankstelle,ESSO,BAT GRUNEWALD A115,14129,52.4345195,13.1916491,diesel,2.899,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,79a7e854-833d-4b0d-89b9-db0053369ff9,Shell Schoenefeld Wassmannsdorfer Allee 1,Shell,Wassmannsdorfer Allee 1,12529,52.368028,13.467417,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,be5c6214-ea9b-4fde-8355-42b80dbcb9df,TotalEnergies Berlin-Schoenefeld,TotalEnergies,Elly-Beinhorn-Ring 2A,12529,52.370372,13.527195,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,be82caa8-a72e-4834-a5e7-e947488e9522,Bft Berlin Kladower Damm 332,bft,Kladower Damm 332,14089,52.45763,13.14909,diesel,1.989,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,34b4ac1b-77af-481c-88b5-237921f4eb7c,Aral Tankstelle,ARAL,Zeppelinstraße 2,12529,52.367813,13.560766,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,f0976214-5807-4a45-8e11-6f936a7e97ad,Aral Tankstelle,ARAL,Königstraße 58,14109,52.41921,13.158542,diesel,2.009,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,44f549e9-3bc7-4289-8e1e-c47df3e93cca,TotalEnergies Berlin,TotalEnergies,Adlergestell 623,12527,52.387774,13.630654,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,10c1dac6-ede3-46ba-a6fc-928349dc52bc,Sprint Berlin-Mueggelheim Gosener Damm,Sprint,Gosener Damm 13-15,12559,52.41,13.666622,diesel,1.999,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,c1bf4b72-fa05-42b1-b983-c16aa7108d6a,Esso Tankstelle,ESSO,FUERSTENWALDER ALLEE 100,12589,52.436652,13.695944,diesel,2.079,,True
+2026-12-13T19:12:39+00:00,DE,Berlin,Tankerkönig / MTS-K,57f8f3a5-eea9-4368-b480-2298582a8437,Aral Tankstelle,ARAL,Adlergestell 748,12527,52.37881,13.644191,diesel,1.999,,True
