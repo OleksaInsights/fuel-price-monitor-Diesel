@@ -258,3 +258,7 @@ run_time_utc,country,city,source,station_id,station_name,brand,address,postcode,
 2026-12-14T08:21:47+00:00,AT,Wien,E-Control,1354946,AVANTI - Wien Brünner Straße 420,,Brünner Strasse 420,1210,48.31144,16.43012,diesel,1.899,,True
 2026-12-14T08:21:47+00:00,AT,Wien,E-Control,38026,AVANTI - Wien Julius Ficker Straße 77,,Julius Ficker Strasse 77,1210,48.26672,16.44859,diesel,1.872,,True
 2026-12-14T08:21:47+00:00,AT,Wien,E-Control,1475672,Lohberger,,Richard Neutra Gasse 9B,1210,48.270922,16.430977,diesel,1.889,,True
+2026-12-14T10:56:03+00:00,AT,Wien,E-Control,1354670,JET TANKSTELLE,,TRIESTERSTRASSE 292,1230,48.131138,16.321654,diesel,1.813,,True
+2026-12-14T10:56:03+00:00,AT,Wien,E-Control,33384,SOCAR Wien-Altmannsdorferstraße,,Altmannsdorfer Straße 200a,1230,48.1400585,16.3237024,diesel,1.814,,True
+2026-12-14T10:56:03+00:00,AT,Wien,E-Control,1354892,JET TANKSTELLE,,LAXENBURGER STRASSE 248,1230,48.135681,16.356244,diesel,1.83,,True
+2026-12-14T10:56:03+00:00,AT,Wien,E-Control,621285,OIL! Tankstelle,,Laxenburger Straße 244,1230,48.1388,16.358,diesel,1.835,,True
