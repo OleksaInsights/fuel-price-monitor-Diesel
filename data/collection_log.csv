@@ -324,3 +324,8 @@ run_time_utc,country,status,rows_collected,message
 2026-12-14T13:56:33+00:00,PT,ok,60,
 2026-12-14T13:56:33+00:00,DE,ok,278,
 2026-12-14T13:56:33+00:00,AT,ok,88,
+2026-12-14T16:41:58+00:00,FR,ok,40,
+2026-12-14T16:41:58+00:00,ES,error,0,"RuntimeError: Could not get data from https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/28: HTTPSConnectionPool(host='energia.serviciosmin.gob.es', port=443): Max retries exceeded with url: /ServiciosRestCarburantes/PreciosCarburante"
+2026-12-14T16:41:58+00:00,PT,ok,60,
+2026-12-14T16:41:58+00:00,DE,ok,278,
+2026-12-14T16:41:58+00:00,AT,ok,88,
