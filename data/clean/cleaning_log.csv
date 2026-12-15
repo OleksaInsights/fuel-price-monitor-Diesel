@@ -1,5 +1,5 @@
 step,country,rows
-rows read,all,37865
+rows read,all,38325
 removed: test runs before 7 Dec 2026,all,2010
 removed: duplicate station in same snapshot,all,0
 removed: impossible price (<0.8 or >3.5 EUR),FR,0
@@ -7,14 +7,14 @@ removed: impossible price (<0.8 or >3.5 EUR),ES,0
 removed: impossible price (<0.8 or >3.5 EUR),PT,0
 removed: impossible price (<0.8 or >3.5 EUR),DE,0
 removed: impossible price (<0.8 or >3.5 EUR),AT,0
-flagged: unusual price (kept),FR,136
+flagged: unusual price (kept),FR,139
 flagged: unusual price (kept),ES,0
 flagged: unusual price (kept),PT,0
-flagged: unusual price (kept),DE,136
+flagged: unusual price (kept),DE,138
 flagged: unusual price (kept),AT,0
 stations with a known brand,FR,37 of 40
 stations with a known brand,ES,229 of 229
 stations with a known brand,PT,60 of 60
 stations with a known brand,DE,278 of 278
-stations with a known brand,AT,135 of 135
-rows in clean file,all,35855
+stations with a known brand,AT,136 of 136
+rows in clean file,all,36315
