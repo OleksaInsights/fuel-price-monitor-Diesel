@@ -1,0 +1,85 @@
+run_time_utc,country,city,source,station_id,station_name,brand,address,postcode,latitude,longitude,fuel,price_eur,price_updated_at,is_open
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1469126,Turmöl Quick,,Breitenfurterstraße 473,1230,48.137832,16.257546,diesel,1.838,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,33381,SOCAR Wien-Endresstraße,,Endresstraße 69,1230,48.1486138,16.2777595,diesel,1.848,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354794,JET TANKSTELLE,,KETZERGASSE 208,1230,48.130709,16.289516,diesel,1.843,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354920,OMV - Wien Brunner Straße 77-79,,Brunner Strasse 77-79,1230,48.13342,16.29849,diesel,1.859,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354670,JET TANKSTELLE,,TRIESTERSTRASSE 292,1230,48.131138,16.321654,diesel,1.847,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,33384,SOCAR Wien-Altmannsdorferstraße,,Altmannsdorfer Straße 200a,1230,48.1400585,16.3237024,diesel,1.848,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354892,JET TANKSTELLE,,LAXENBURGER STRASSE 248,1230,48.135681,16.356244,diesel,1.896,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1132041,DISKONT,,Simmeringer Hauptstraße 334-336,1110,48.147423,16.461307,diesel,1.881,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1473128,Diskont Tankstelle,,Breitenfurter Strasse 261 (am HOFER Parkplatz),1230,48.1511,16.3007,diesel,1.838,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354849,JET TANKSTELLE,,BREITENFURTERSTRASSE 164,1230,48.153886,16.301339,diesel,1.848,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474215,eni,,Breitenfurter Strasse 325-327,1230,48.14312,16.29248,diesel,1.859,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1472147,Turmöl Quick,,Altmannsdorfer Straße 96,1120,48.1618,16.31747,diesel,1.838,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474287,eni,,Breitenfurterstrasse 215,1230,48.156939,16.305341,diesel,1.859,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35768,BP,,Altmannsdorferstr.117,1120,48.1609065,16.3184664,diesel,1.909,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1475111,Turmöl,,Altmannsdorferstraße 150,1230,48.154766,16.31935,diesel,1.843,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,334,OMV - Wien Sterngasse 13,,Sterngasse 13,1230,48.14891,16.33836,diesel,1.899,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35729,BP,,Triesterstrasse 153,1100,48.15669974,16.34239786,diesel,1.919,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35755,BP,,Triesterstrasse 104,1100,48.15715224,16.34123557,diesel,1.919,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35758,BP,,Triesterstrasse 68,1100,48.16565603,16.34673579,diesel,1.919,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474286,eni,,Raxstrasse 44 / Windtenstrasse 2A,1100,48.1676,16.3551,diesel,1.919,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35686,BP,,Wienerbergstr. 29,1120,48.170951,16.33682,diesel,1.919,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354903,OMV - Wien Laxenburger Straße 202,,Laxenburger Strasse 202,1232,48.14651,16.36108,diesel,1.919,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474608,Turmöl Quick,,Gadnergasse 1,1110,48.16636,16.41091,diesel,1.894,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354731,JET TANKSTELLE,,GADNERGASSE 6,1110,48.16679,16.410194,diesel,1.899,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1473829,Turmöl,,Laaer Bergstraße 207,1100,48.15160789,16.3968349,diesel,1.903,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1473828,Turmöl,,Grenzackerstraße 2-4,1100,48.162894,16.379636,diesel,1.903,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1473830,Turmöl,,Absberggasse 28,1100,48.17106,16.388597,diesel,1.903,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1469546,AVANTI - Wien Jedletzbergerstraße 7,,Jedletzbergerstrasse 7,1110,48.17054,16.45797,diesel,1.883,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354942,JET TANKSTELLE,,JEDLETZBERGERSTRASSE 18,1110,48.168847,16.459643,diesel,1.888,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354667,JET TANKSTELLE,,SIMMERINGER HAUPTSTRASSE 275,1110,48.159966,16.43266,diesel,1.898,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35692,BP,,Zinnergasse 4,1110,48.1612431,16.4713858,diesel,1.929,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354953,AVANTI - Wien Guldengasse 13,,Guldengasse 13,1140,48.1953,16.28135,diesel,1.909,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354779,JET TANKSTELLE,,HIETZINGER KAI 99,1130,48.19022,16.289543,diesel,1.911,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,211194,DISK,,Ameisgasse 49-51,1140,48.194995,16.299421,diesel,1.909,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,402052,Shell Austria,,LAINZERSTRASSE 14,1130,48.18551,16.29624,diesel,1.919,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,437498,Shell Austria,,HADIKGASSE 128-134,1140,48.190443,16.294513,diesel,1.921,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,36271,AVANTI - Wien Simmeringer Hauptstraße 5,,Simmeringer Hauptstrasse 5,1110,48.18388,16.4059,diesel,1.893,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474280,eni,,Oberzellergasse 2a,1030,48.193838,16.396971,diesel,1.919,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35725,BP,,Laxenburgerstrasse 2a,1100,48.183485,16.373405,diesel,1.919,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474281,eni,,Gudrunstrasse 116 - 118,1100,48.17806,16.37857,diesel,1.919,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35780,BP,,Arsenalstrasse 5b,1030,48.1776167,16.3929526,diesel,1.959,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35676,BP,,Franzosengraben,1030,48.1867771,16.4130517,diesel,1.969,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,370714,Shell Austria,,AM KAISERMUEHLENDAMM 140,1220,48.20715,16.44691,diesel,1.939,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474214,eni,,Biberhaufenweg 115,1220,48.202378,16.473838,diesel,1.939,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474279,eni,,Handelskai 388a,1020,48.2032,16.4358,diesel,1.969,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354951,AVANTI - Wien Esslinger Hauptstraße 32,,Esslinger Hauptstrasse 32,1220,48.2145,16.51461,diesel,1.934,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1469566,Shell Austria,,SEESTADTSTRASSE 6,1220,48.216561,16.505235,diesel,1.949,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354937,OMV - Wien Groß-Enzersdorfer Straße 24-26,,Gross-Enzersdorfer Strasse 24-26,1220,48.21686,16.49345,diesel,1.949,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35769,BP,,Erzherzog Karlstr. 253,1220,48.2204444,16.48015387,diesel,1.949,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1473551,Turmöl,,Krottenbachstraße 233,1190,48.2456615,16.3164295,diesel,1.874,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,4313,"boesch energy,  turmöl",,Baldiagasse 14a,1160,48.215105,16.3244884,diesel,1.944,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,41286,Maroltinger Tankstelle,,Maroltingergasse 66,1160,48.2102455,16.3058551,diesel,1.946,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474207,eni,,Huttengasse 73-75,1160,48.21114,16.31069,diesel,1.949,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474290,eni,,Krottenbachstrasse 32-34,1190,48.2407,16.3393,diesel,1.889,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1477241,Turmöl,,Bennoplatz 4,1080,48.21195,16.3418,diesel,1.897,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35754,BP,,Krottenbachstr. 17,1190,48.2403021,16.3418194,diesel,1.899,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,6083,Turmöl Quick,,Währinger Gürtel 116,1090,48.2266238,16.3504673,diesel,1.944,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1131667,AWI-Diskont Bedienungstankstelle,,Sternwartestraße 23,1180,48.2295664,16.3462611,diesel,1.959,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1493412,Turmöl,,Engerthstraße 146,1200,48.233780449763955,16.391924750717475,diesel,1.953,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354901,AVANTI - Wien Gaussplatz 1,,Gaussplatz 1,1020,48.22588,16.3708,diesel,1.954,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,41587,DISK,,Franzensbrückenstraße 15,1020,48.21461,16.39166,diesel,1.959,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,427017,Shell Austria,,AUSSTELLUNGSSTRASSE 4,1020,48.21777,16.39464,diesel,1.969,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,35750,BP,,Handelskai 276-280,1020,48.2165742,16.4171484,diesel,1.969,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1468806,DISKONT TANKSTELLE WIEN 22,,Erzherzog-Karl-Straße 12,1220,48.238192,16.432431,diesel,1.879,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474213,eni,,Donaustadtstrasse 43,1220,48.222678,16.44443,diesel,1.909,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,395309,Shell Austria,,DONAUSTADTSTRASSE 37C,1220,48.22704,16.44498,diesel,1.919,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,450350,Shell Austria,,DARINGERGASSE 1A,1190,48.24722,16.33481,diesel,1.889,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354955,AVANTI - Wien Heiligenstädter Straße 196,,Heiligenstädter Strasse 196,1190,48.28511,16.34549,diesel,1.929,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1475831,"boesch energy,  turmöl",,Brünnerstr. 64,1210,48.26578,16.4036,diesel,1.874,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474309,Diskont Tankstelle,,Shuttleworthstrasse 11 (am HOFER Parkplatz),1210,48.27123,16.40904,diesel,1.874,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,449653,Shell Austria,,LEOPOLDAUERSTRASSE 51,1210,48.25993,16.41174,diesel,1.879,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354930,JET TANKSTELLE,,LEOPOLDAUERSTRASSE 40,1210,48.25895,16.41139,diesel,1.879,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1473491,Turmöl,,Pragerstraße 155,1210,48.276582,16.388104,diesel,1.907,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1469406,JET TANKSTELLE,,PRAGERSTRASSE 138,1210,48.278186,16.388013,diesel,1.907,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,7685,Diskonttankstelle Jandl,,Dassanowskyweg 12,1220,48.2660299,16.4620288,diesel,1.843,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474472,Diskont Tankstelle,,Donaufelderstrasse 137 (am HOFER Parkplatz),1210,48.25258,16.42698,diesel,1.874,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474284,eni,,Leopoldauerstrasse 180,1210,48.2624,16.4359,diesel,1.899,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1475672,Lohberger,,Richard Neutra Gasse 9B,1210,48.270922,16.430977,diesel,1.919,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,38026,AVANTI - Wien Julius Ficker Straße 77,,Julius Ficker Strasse 77,1210,48.26672,16.44859,diesel,1.934,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,234,AVANTI - Wien Wagramer Straße 179,,Wagramer Strasse 179,1210,48.25964,16.45031,diesel,1.934,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354660,JET TANKSTELLE,,RAUTENWEG 9,1220,48.263651,16.459702,diesel,1.939,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1474212,eni,,Rautenweg 13,1220,48.263207,16.461068,diesel,1.959,,False
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,450002,Shell Austria,,WAGRAMER STRASSE 203,1210,48.26443,16.45486,diesel,1.964,,True
+2026-12-26T00:58:49+00:00,AT,Wien,E-Control,1354939,AVANTI - Wien Prager Straße 270-272,,Prager Strasse 270-272,1210,48.28664,16.38404,diesel,1.902,,True
